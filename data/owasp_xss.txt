@@ -1,0 +1,3 @@
+Cross-Site Scripting allows attackers to inject malicious scripts into web pages.
+It can steal cookies or hijack sessions.
+Mitigation includes output encoding and input validation.
